@@ -1,0 +1,2 @@
+source C:/IoT/tcp2uart_rs485/build/gdbinit/symbols
+source C:/IoT/tcp2uart_rs485/build/gdbinit/connect
